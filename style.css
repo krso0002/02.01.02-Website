@@ -1,0 +1,208 @@
+/*************** RESET *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+main {
+  max-width: 1280px;
+  margin-inline: auto;
+}
+
+/* BAGGRUNDS FARVE */
+body {
+  background-color: #c7c7c7;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+/* FONT OVERSKRIFT */
+
+.roboto.uniquifier {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "archivo_black";
+  src: url("./font/archivo_black.woff2") format("woff2"),
+    url("./font/archivo_black.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+ul {
+  padding-left: 10px;
+}
+
+h1 {
+  font-family: "archivo_black";
+  text-transform: uppercase;
+  word-wrap: break-word;
+  padding-left: 2px;
+  color: #000000;
+}
+
+h2 {
+  font-family: "archivo_black", sans-serif;
+  text-transform: uppercase;
+  font-size: 1.2rem;
+  padding-left: 2px;
+  margin-top: 2px;
+  color: #000000;
+}
+
+.h2_galleri {
+  line-height: 200%;
+  padding-left: 10px;
+}
+
+h3 {
+  font-family: "archivo_black", sans-serif;
+  margin-top: 1%;
+  font-size: 0.9rem;
+  padding-left: 2px;
+  color: #1c1d1f;
+}
+
+@font-face {
+  font-family: "josefin_slab";
+  src: url("./font/Josefin_slab/josefinslab-variablefont_wght-webfont.woff2")
+      format("woff2"),
+    url("./font/Josefin_slab/josefinslab-variablefont_wght-webfont.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+p {
+  font-family: "josefin_slab", sans-serif;
+  font-size: 0.8rem;
+  margin-block: 0.5rem;
+  line-height: 140%;
+  color: #1c1d1f;
+}
+
+nav li {
+  color: #1c1d1f;
+}
+
+a {
+  font-family: "josefin_slab", sans-serif;
+  border-radius: 5%;
+  font-size: 0.8rem;
+}
+
+.button {
+  font-family: "josefin_slab", sans-serif;
+  background-color: #ffffff;
+  font-size: 0.6rem;
+  font-weight: bold;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  padding: 0.5em 1em;
+  border: none;
+  border-radius: 5px;
+  display: inline-block;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+dl {
+  font-family: "josefin_slab", sans-serif;
+  font-size: 0.8rem;
+  line-height: 150%;
+  margin-bottom: 0.3rem;
+}
+
+dt {
+  font-weight: bold;
+
+  margin-left: 5px;
+}
+
+dd {
+  margin-left: 5px;
+  font-size: 0.7rem;
+}
+
+/* BILLEDER */
+
+img {
+  margin-block: 0.3rem;
+  color: #ffffff;
+}
+
+/* ANDET */
+
+main {
+  padding: 10px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0%;
+}
+
+footer {
+  font-family: "josefin_slab";
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  padding: 10px;
+
+  list-style: none;
+  color: #1c1d1f;
+}
+
+/* MENU */
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: hsl(0, 0%, 98%);
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  justify-content: flex-end;
+}
+
+.menu li {
+  margin-right: 15px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 8px;
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #ffffff;
+}
+
+@media screen and (max-width: 840px) {
+  .menu {
+    display: none;
+  }
+}

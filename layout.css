@@ -1,0 +1,160 @@
+/*************** RESET *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  max-width: 1280px;
+  margin-inline: auto;
+}
+
+/* MOBIL GALLERI */
+
+@media (max-width: 840px) {
+  .grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    gap: 10px;
+  }
+  .img1 {
+    grid-column: 1 / span2;
+  }
+
+  .img2 {
+    grid-column: 1;
+  }
+  .img3 {
+    grid-column: 2;
+    margin-left: 8px;
+  }
+
+  .img4 {
+    grid-column: 1 / span2;
+  }
+
+  .img5 {
+    grid-column: 1 / span2;
+  }
+
+  .img6 {
+    grid-column: 1 / span2;
+  }
+}
+
+/* DESKTOP */
+
+@media (min-width: 840px) {
+  .grid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+  }
+
+  /* MIN COMPUTER */
+
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .grid_1-1 > p {
+    grid-column: 2;
+  }
+
+  .grid_1-1 div {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* OPERATIVSYSTEMER */
+
+  .grid_5-3 {
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    grid-template-rows: auto;
+    gap: 20px;
+  }
+
+  .grid_2-3 {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 20px;
+  }
+
+  .grid_3-2 {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 20px;
+
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .grid_3-2 .order {
+    order: 1;
+  }
+
+  /* KOMPONENTER */
+
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+  }
+  .flex_col {
+    display: flex;
+    flex-direction: column;
+  }
+  .flex_col img:last-child {
+    margin-top: auto;
+  }
+
+  /* GALLERI */
+
+  .grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+  }
+
+  .img1 {
+    grid-column: 1 / span 2;
+  }
+
+  .img2 {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .img3 {
+    grid-column: 4;
+    grid-row: 1;
+    margin-left: 8px;
+  }
+
+  .img4 {
+    grid-column: 3 / span2;
+    grid-row: 1;
+    align-self: end;
+    height: 48%;
+  }
+
+  .img5 {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .img6 {
+    grid-column: 2 / span4;
+    grid-row: 2;
+  }
+
+  /* ANDET */
+
+  .order {
+    order: -1;
+  }
+}
